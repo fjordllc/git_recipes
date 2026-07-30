@@ -33,7 +33,11 @@ article{
   display: block;
   margin: 0 auto;
 }
-
+.recipe-image {
+  width: 300px;
+  max-width: 100%;
+  height: auto;
+} 
 /* ========== typography ========== */
 h1{
   margin: 0 0 10px;
